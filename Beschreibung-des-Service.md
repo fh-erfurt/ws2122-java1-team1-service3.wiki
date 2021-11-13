@@ -1,7 +1,6 @@
 ## Beschreibung
 ### Allgemein
 * Fakultätsbezogene Informationen zur Verfügung stellen
-* Weitere Anzeigemöglichkeit von Schwarzem Brett (neben der Webseite)
 * ggf. APIs nutzen, um Informationen von Moodle, AI.Fh-erfurt.de, etc. zu sammeln
 
 ## Teilbereiche
