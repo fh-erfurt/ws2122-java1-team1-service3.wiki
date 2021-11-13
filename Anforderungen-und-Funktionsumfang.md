@@ -14,4 +14,4 @@
 
 # Funktionen
 * Die Studenten können für sie relevante Informationen und Termine zu ihren eingetragenen Prüfungen abrufen
-* Das System bietet Benutzern die Möglichkeit sich mit ihrem FH-Account anzumelden
+* Verantwortliche Mitarbeiter können Modulen Dokumentreferenzen zuordnen
