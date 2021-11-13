@@ -5,7 +5,7 @@
 
 ## Teilbereiche
 ### Studieninhalte
-* Einsehen von Modulinhalten (vgl. Moodle)
+* Einsehen von Modulinhalten
 * Verfügbarkeit von wichtigen Dokumenten
 * Modulübersicht im Semester
 * Modulbeschreibungen einsehen
