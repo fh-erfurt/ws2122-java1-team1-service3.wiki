@@ -1,6 +1,7 @@
 * Die Datenstruktur festlegen (welche Objekte sollen gespeichert werden)
 
 # Anforderungen
+* Das System muss Datenstrukturen liefern um Fakultäten, Studiengänge, Personen abzubilden
 * Das System muss den Studierenden und Mitarbeitern die Möglichkeit bieten sich einer Fakultät zuzuorden
 * Das System muss den Studierenden die Möglichkeit bieten sich einem Studiengang und Semester zuzuordnen
 
