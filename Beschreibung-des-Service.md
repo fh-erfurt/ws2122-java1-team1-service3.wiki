@@ -1,3 +1,10 @@
+# Beschreibung
+## Allgemein
+* Fakultätsbezogene Informationen darstellen
+* Weitere Anzeigemöglichkeit von Schwarzem Brett (neben der Webseite)
+* 
+
+# Teilbereiche
 ## Studieninhalte
 * Einsehen von Modulinhalten (vgl. Moodle)
 * Verfügbarkeit von wichtigen Dokumenten
