@@ -4,8 +4,9 @@
 * Das System muss Datenstrukturen liefern, um folgende Punkte abzubilden:
     * Fakultäten
     * Studiengänge
-    * Personen
+    * Personen (zunächst Kontaktdaten)
     * Module (mit Zuordnung zu Studiengang und Lehrpersonal)
+    * Dokumentrefenzen (als Ergänzung zu Modulinformationen)
     * Prüfungstermine (mit Zuordnung zu Modul, Optional: mögliche Individuelle Zuasmmenstellung)
 
 * Das System muss den Studierenden und Mitarbeitern die Möglichkeit bieten sich einer Fakultät zuzuorden
