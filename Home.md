@@ -1,1 +1,9 @@
-Welcome to the ws2122-java1-team1-service3 wiki!
+# Gliederung
+
+* Teammitglieder
+
+* Beschreibung
+
+* Anforderungen/ Funktionsumfang
+
+* Weitere geplante Schritte
