@@ -1,5 +1,3 @@
-# Teammitglieder
-
 - Sarah Sharafat
 - Falko Kühn
 - Marvin Pohl
