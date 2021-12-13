@@ -1,6 +1,6 @@
 # Gliederung
 * Teammitglieder
 * Allgemeiner Stand
-* Klassenmodell
+* Klassendiagramm
 * Mögliche Probleme
 * Weitere geplante Schritte
