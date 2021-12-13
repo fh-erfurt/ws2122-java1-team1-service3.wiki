@@ -1,5 +1,5 @@
 # Gliederung
 * Teammitglieder
-* Beschreibung
-* Anforderungen/ Funktionsumfang
+* Allgemeiner Stand
+* Klassenmodell
 * Weitere geplante Schritte
