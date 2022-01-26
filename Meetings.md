@@ -1,3 +1,6 @@
+# 26.01.2022
+![](https://cdn.discordapp.com/attachments/911158081478594566/935879827196612628/Klassendiagramme.jpg)
+![](https://cdn.discordapp.com/attachments/911158081478594566/935879826693312522/KlassendiagrammeALTERNATIVE.jpg)
 # 17.01.2022
 - Klassen anpassen an die anderen Klassen
 - Tests für die Klassen erstellen
