@@ -18,14 +18,17 @@ https://github.com/fh-erfurt/ws2122-java1-team1-service3/blob/main/doc/reports/2
 # 17.01.2022
 - Klassen anpassen an die anderen Klassen
 - Tests für die Klassen erstellen
+
 https://github.com/fh-erfurt/ws2122-java1-team1-service3/blob/main/doc/reports/2022-01-17%20team1%20service3%20report.pdf
 # 10.01.2022
 - Klassen alle erstellt (jeder eine)
 - Verweis auf andere Klassen erstmal mit Platzhalter Typos "String"
+
 https://github.com/fh-erfurt/ws2122-java1-team1-service3/blob/main/doc/reports/2022-01-10%20team1%20service3%20report.pdf
 # 03.01.2022
 - Git Abstimmung und Workflow festlegen
 - alle können Pull Requests machen, auf Branch arbeiten
+
 https://github.com/fh-erfurt/ws2122-java1-team1-service3/blob/main/doc/reports/2022-01-03%20team1%20service3%20report.pdf
 # 11.12.2021
 ![](https://cdn.discordapp.com/attachments/911158081478594563/919227356927893624/Klassendiagramme.jpg)
